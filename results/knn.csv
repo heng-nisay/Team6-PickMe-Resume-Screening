@@ -1,2 +1,0 @@
-Model,Best Parameters,Train Macro F1,Accuracy,Macro Precision,Macro Recall,Macro F1,ROC AUC,Mean CV Macro F1,Training Time
-K-Nearest Neighbors,"{""classifier__n_neighbors"": 21, ""classifier__p"": 1, ""classifier__weights"": ""uniform""}",0.8939871928338934,0.9,0.8845289214874776,0.8755471837467009,0.879832711111562,0.9614600638189112,0.8846624759719874,0.10232620011083782
