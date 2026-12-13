@@ -1,2 +1,0 @@
-Model,Best Parameters,Train Macro F1,Accuracy,Macro Precision,Macro Recall,Macro F1,ROC AUC,Mean CV Macro F1,Training Time
-Support Vector Machine (SVM),"{""classifier__C"": 10, ""classifier__gamma"": 0.01, ""classifier__kernel"": ""rbf""}",0.8922210808464637,0.9055,0.8918115787897269,0.8812143226034483,0.8862361034240225,0.9668380285956341,0.8915439484974221,3.067199700002675
