@@ -1,0 +1,2 @@
+Model,Best Parameters,Train Macro F1,Accuracy,Macro Precision,Macro Recall,Macro F1,ROC AUC,Mean CV Macro F1,Training Time
+Gaussian Naive Bayes,"{""classifier__var_smoothing"": 1e-12}",0.8745814623494326,0.886,0.8589680536364634,0.884267676211083,0.8694552849997252,0.9537346548672379,0.8740553707650992,0.024071199994068593
