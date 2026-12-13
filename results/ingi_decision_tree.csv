@@ -1,0 +1,2 @@
+Model,Best Parameters,Train Macro F1,Accuracy,Macro Precision,Macro Recall,Macro F1,ROC AUC,Mean CV Macro F1,Training Time
+Decision Tree,"{""classifier__ccp_alpha"": 0.001, ""classifier__class_weight"": null, ""classifier__criterion"": ""entropy"", ""classifier__max_depth"": null, ""classifier__min_samples_leaf"": 1, ""classifier__min_samples_split"": 2}",0.8799381182505992,0.889,0.8729033408467226,0.8596467008088295,0.8658158216712417,0.9486277165502733,0.8733368306434783,0.13101770001230761
