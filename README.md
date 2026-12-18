@@ -156,7 +156,7 @@ The table below summarises the performance of all six models and the Dummy Class
 |---|---:|---:|---:|---:|---:|---:|
 | SVM | 0.9055 | 0.8918 | 0.8812 | 0.8862 | 0.8915 | 0.9668 |
 | Logistic Regression | 0.9052 | 0.8890 | 0.8844 | 0.8867 | 0.8900 | 0.9648 |
-| Random Forest | 0.9018 | 0.8871 | 0.8772 | 0.8819 | 0.8891 | 0.9636 |
+| Random Forest | 0.9008 | 0.8860 | 0.8758 | 0.8807 | 0.8888 | 0.9636 |
 | KNN | 0.9000 | 0.8845 | 0.8755 | 0.8798 | 0.8847 | 0.9615 |
 | Gaussian Naive Bayes | 0.8860 | 0.8590 | 0.8843 | 0.8695 | 0.8741 | 0.9537 |
 | Decision Tree | 0.8890 | 0.8729 | 0.8596 | 0.8658 | 0.8733 | 0.9486 |
@@ -322,7 +322,9 @@ We developed a Gradio web application to demonstrate how our selected Logistic R
 
 ### 8.1 ML Screening Simulator
 
-The application loads the saved Logistic Regression pipeline from `models/meytan_logistic_regression.joblib` without retraining the model.
+The application allows users to select and test all six trained
+classification models, with Logistic Regression selected as
+the default recommended model.
 
 Users enter six candidate features:
 
@@ -333,23 +335,41 @@ Users enter six candidate features:
 - Resume length
 - GitHub activity
 
-The application automatically calculates the seventh feature, `projects_per_year_smoothed`.
+The application automatically calculates the seventh feature,
+`projects_per_year_smoothed`.
 
-The application displays the predicted shortlisting outcome, estimated shortlisting probability, engineered feature and model performance metrics.
+Users can view the predicted shortlisting outcome, estimated
+probability and compare predictions from all six models using
+the same candidate information.
+
+The application loads the saved trained models without
+retraining them.
 
 ### 8.2 CV Fit & Improvement
 
-This feature allows users to upload their CV or paste their CV text and provide a target job title and job description.
+This feature allows users to upload a CV in PDF, DOCX or TXT
+format or paste their CV text and enter a target job title
+and job description.
 
-The CV Fit Score is calculated using a rule-based method:
+The application extracts candidate information and identifies
+relevant keywords and skills from the job requirements.
 
-- Keyword match (52%)
-- Job title alignment (23%)
-- Quantified achievements (25%)
+Users can review and adjust the keyword checklist, education
+level, years of experience, project count and GitHub activity.
 
-The application identifies matched and missing keywords and provides suggestions for improving the CV.
+The skills match score, resume length and smoothed projects
+per year are calculated automatically.
 
-This feature is separate from the trained Logistic Regression model and does not represent an actual hiring probability.
+The extracted features are then passed to the trained
+Logistic Regression model to generate a simulated
+shortlisting prediction.
+
+The application also provides suggestions to help candidates
+improve their CV before applying.
+
+CV feature extraction and keyword matching use rule-based
+methods, while the shortlisting prediction uses machine
+learning.
 
 ### 8.3 Running the Application
 
@@ -363,12 +383,15 @@ Open the local URL displayed in the terminal to access the application.
 
 ChatGPT was used to assist with application development and debugging.
 
-### 8.4 Demo Screenshot
+### 8.4 Demo Screenshots
 
-![PickMe AI ML Screening Simulator](slides/pickme-demo.jpg)
+**ML Screening Simulator**
 
-The application is a proof of concept for educational purposes and is not intended to make real recruitment decisions.
+![ML Screening Simulator](slides/ml-screening-demo.png)
 
+**CV Fit & Improvement**
+
+![CV Fit and Improvement](slides/cv-fit-demo.png)
 
 ## 9. Team Members and Contributions
 
