@@ -1,8 +1,25 @@
-pandas
-numpy
-matplotlib
-seaborn
-scikit-learn
-joblib
-streamlit
-jupyter
+# Core data processing
+pandas==3.1.2
+numpy==2.5.5
+scipy==1.18.1
+
+# Machine learning
+scikit-learn==1.9.1
+joblib==1.6.0
+
+# Data visualization and EDA
+matplotlib==3.11.2
+seaborn==0.13.2
+
+# Jupyter notebooks
+jupyter==1.1.1
+ipykernel==7.4.0
+nbformat==5.11.1
+nbconvert==7.17.2
+
+# Demo application
+gradio==6.33.0
+
+# Resume file processing
+pymupdf==2.2
+python-docx==1.2.0

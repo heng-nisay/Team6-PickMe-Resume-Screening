@@ -1,2 +1,2 @@
 Model,Best Parameters,Train Macro F1,Accuracy,Macro Precision,Macro Recall,Macro F1,ROC AUC,Mean CV Macro F1,Training Time
-Random Forest,"{""classifier__max_depth"": 10, ""classifier__min_samples_leaf"": 4, ""classifier__min_samples_split"": 2, ""classifier__n_estimators"": 200}",0.9166518618056335,0.9018333333333334,0.8871235174781523,0.8771738044446755,0.8818999273988659,0.9636326969171879,0.8891083380417968,3.1240207089995238
+Random Forest,"{""classifier__max_depth"": 10, ""classifier__min_samples_leaf"": 4, ""classifier__min_samples_split"": 2, ""classifier__n_estimators"": 200}",0.916499133648429,0.9008333333333334,0.8860089923659238,0.8758285048565012,0.8806575308725095,0.9635917822824058,0.8888450730679095,5.371315500000492
