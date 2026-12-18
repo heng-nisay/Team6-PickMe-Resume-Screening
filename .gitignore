@@ -14,3 +14,13 @@ __pycache__/
 
 # macOS system files
 .DS_Store
+# Personal and test CV documents
+data/*CV*.pdf
+data/test_cv.*
+
+# VS Code settings
+.vscode/
+
+# Temporary files
+*.log
+.DS_Store
